@@ -1,0 +1,188 @@
+- year: 2026
+  month: "Oct"
+  title: "Rethinking AI Computing through 3D Integration and Co-design"
+  venue: "Apple, Cupertino"
+
+- year: 2026
+  month: "Aug"
+  title: "Towards Scalable Probabilistic Computing: Devices, Distributed Architectures, and Applications"
+  venue: "HPE Labs External Tech Talks"
+
+- year: 2026
+  month: "Aug"
+  title: "Stochastic Attention for Energy-Efficient Inference: A Full-Stack Roadmap"
+  venue: "AMD"
+
+- year: 2026
+  month: "Jul"
+  title: "From Devices to Systems: 3D Integration and Sparse Computing for Energy-Efficient AI Hardware"
+  venue: "Qualcomm, San Diego"
+
+- year: 2026
+  month: "Jul"
+  title: "Is the EDA Industry Fundamentally Ill-Prepared for True 3D Heterogeneous Integration?"
+  venue: "Invited panelist, Design Automation Conference"
+
+- year: 2026
+  month: "May"
+  title: "Reconfigurable and Scalable Probabilistic Computing with P-bits"
+  venue: "International Workshop on Ising Machines, Singapore"
+
+- year: 2025
+  month: "Dec"
+  title: "From Devices to Systems: Monolithic 3D Integration for Future AI Hardware"
+  venue: "IEEE International Conference on Emerging Electronics, Bengaluru, India"
+
+- year: 2025
+  month: "Dec"
+  title: "From Devices to Systems: Monolithic 3D Integration for Future AI Hardware"
+  venue: "Indian Institute of Technology, Kharagpur, India"
+
+- year: 2025
+  month: "Oct"
+  title: "Scaling AI/ML Hardware Powered by Non-Volatile Memory, Ultra-Dense Heterogeneous 3D, and Multi-Chiplet Integration"
+  venue: "Asilomar Conference, Pacific Grove, CA"
+  authors: "S. Dayo, T. Srimani, R. Radway, S. Mitra"
+  url: "https://cmsworkshops.com/Asilomar2025/view_paper.php?PaperNum=1092"
+
+- year: 2025
+  month: "Oct"
+  title: "Ultra-Dense 3D Integration: Technology Foundations and Lab-to-Fab Innovations"
+  venue: "IEEE Nanotechnology Materials and Devices Conference (NMDC)"
+
+- year: 2025
+  month: "Oct"
+  title: "Breaking Silos: Technology Foundations for Future Fabs"
+  venue: "Reimagining the Semiconductor Future workshop, San Francisco, CA"
+
+- year: 2025
+  month: "Aug"
+  title: "Towards Multi-Chip Distributed Accelerators for Probabilistic Algorithms"
+  venue: "Indian Institute of Technology, Bombay, India"
+
+- year: 2025
+  month: "Jul"
+  title: "Ultra-dense 3D Heterogeneous Integration of Logic and Memory and their Lab-to-Fab"
+  venue: "IEEE International Conference on Nanotechnology (IEEE-NANO), Washington, DC"
+
+- year: 2025
+  month: "Mar"
+  title: "NanoSystems: Lab-to-fab"
+  venue: "Semiconductors: Opportunities and Challenges, INL, Braga, Portugal"
+
+- year: 2024
+  month: "Sep"
+  title: "The next leap in computing systems: powered by beyond-silicon technologies and their lab-to-fab"
+  venue: "ECE Graduate Seminar Series, Carnegie Mellon University"
+
+- year: 2024
+  month: "Sep"
+  title: "Next-generation Probabilistic Computing Hardware with 3D MOSAICs, Illusion Scale-up, and Co-design"
+  venue: "DOE ASCR Analog Computing for Science Workshop, Bethesda, Maryland"
+  authors: "T. Srimani, R. M. Radway, M. Mohseni, K. Y. Çamsarı, S. Mitra"
+  url: "https://arxiv.org/abs/2409.11422"
+
+- year: 2024
+  month: "Aug"
+  title: "NanoSystems: Lab-to-fab and Co-design"
+  venue: "Department of Electrical Engineering, Indian Institute of Technology, Bombay, India"
+
+- year: 2024
+  month: "Aug"
+  title: "The next leap in computing systems: powered by beyond-silicon technologies and their lab-to-fab"
+  venue: "Centre for Nano Science and Engineering, Indian Institute of Science, Bangalore, India"
+
+- year: 2024
+  month: "Mar"
+  title: "Foundry Monolithic 3D Logic+Memory Stack unlocks Large IC Architectural Benefits"
+  venue: "3D Integration Workshop, IEEE DATE"
+
+- year: 2023
+  month: "Nov"
+  title: "New Foundry Monolithic 3D Transistor+Memory Unlocks Large Benefits vs. Conventional Silicon Transistor+Memory within the Same Footprint"
+  venue: "SystemX Fall Conference, Stanford University"
+  authors: "R. Radway, T. Srimani"
+
+- year: 2023
+  month: "Nov"
+  title: "New Foundry Monolithic 3D BEOL Transistor+Memory Stack Unlocks Large IC Architectural Benefits Within the Same Design Footprint at the Same Technology Node"
+  venue: "IEEE/ACM ICCAD SLIP Workshop, San Francisco, USA"
+
+- year: 2023
+  month: "Jul"
+  title: "NanoSystems: Lab to Fab"
+  venue: "IEEE IISc Bangalore, Bangalore, India"
+
+- year: 2023
+  month: "Apr"
+  title: "NanoSystems: Lab to Fab"
+  venue: "IEEE Leuven/MICAS, KU Leuven"
+
+- year: 2022
+  month: "Nov"
+  title: "Talk is Cheap: It Takes Money to Ride the Train"
+  venue: "6.nano seminar series, EECS, MIT"
+  authors: "T. Srimani, M. Shulaker"
+
+- year: 2022
+  month: "Nov"
+  title: "Foundry Monolithic 3D Technology Enables New Architectural Design Points with Large Benefits"
+  venue: "SystemX Fall Conference, Stanford University"
+  authors: "T. Srimani, R.M. Radway"
+
+- year: 2022
+  month: "Nov"
+  title: "NanoSystems: Lab to Fab"
+  venue: "ECE Graduate Seminar Series, Carnegie Mellon University"
+
+- year: 2022
+  month: "May"
+  title: "The Future of Hardware Technologies for Computing: N3XT 3D MOSAIC, Illusion Scaleup, Co-Design"
+  venue: "TCVLSI newsletter"
+  authors: "T. Srimani, R.M. Radway, H.-S.P. Wong, S. Mitra"
+
+- year: 2022
+  month: "Mar"
+  title: "Nanosystems for Energy-Efficient Computing using Carbon Nanotube FETs and Monolithic 3D Integration"
+  venue: "3D Integration Workshop, IEEE DATE"
+
+- year: 2021
+  month: "Nov"
+  title: "Commercial Opportunities for RRAM, CNTs, and Monolithic 3D in the US"
+  venue: "CICS Meeting, MTL, MIT"
+
+- year: 2021
+  month: "May"
+  title: "Beyond-Silicon Technologies for Beyond-Silicon Applications"
+  venue: "CICS Meeting, MTL, MIT"
+
+- year: 2020
+  month: "May"
+  title: "Establishing Emerging Nanotechnologies to Supplement Silicon CMOS within Commercial Fabs and Foundries"
+  venue: "CICS Meeting, MTL, MIT"
+
+- year: 2018
+  month: "Apr"
+  title: "Back Gate Transistors for Highly Scaled and Energy Efficient Digital Electronics"
+  venue: "MIT EECS Masterworks, Best Poster"
+
+- year: 2018
+  month: "Mar"
+  title: "Energy-efficient Digital VLSI using Carbon Nanotube Transistors"
+  venue: "Department of E&ECE, Indian Institute of Technology, Kharagpur, India"
+
+- year: 2018
+  month: "Feb"
+  title: "Back Gate Transistors for Highly Scaled and Energy Efficient Digital Electronics"
+  venue: "MTL Annual Research Conference, MIT"
+
+- year: 2017
+  month: "Nov"
+  title: "Beyond silicon technologies and heterogeneous integration"
+  venue: "Guest Lecture, 6.374, Analysis and Design of Digital Integrated Circuits, MIT"
+
+- year: 2015
+  month: "Aug"
+  title: "Electronics and optoelectronics of a novel transition metal dichalcogenide"
+  venue: "Poster, Indian National Science Academy, Delhi"
+  authors: "T. Srimani, L. Chen, Y. Ma, and C. Zhou"

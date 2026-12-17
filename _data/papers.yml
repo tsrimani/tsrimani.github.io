@@ -1,0 +1,387 @@
+- group: "Forthcoming"
+  kind: "Journal"
+  title: "Monolithic three-dimensional integration for advanced packaging"
+  authors: "L. Hu†, D. Lee†, T. Srimani†, G. Murali†, M. Seol, J.-C. Shin, S.-H. Bae, D. Rich, S. Chowdhury, H.-S. Jang, J. Kim, V. Tung, K. S. Kim, S. Mitra, S. K. Lim, S. W. Kim, J. Kim"
+  venue: "Nature"
+  url: "https://sites.google.com/view/apnl-skku/publications"
+  note: "Accepted"
+  source: "Group listing"
+
+- group: "Forthcoming"
+  kind: "Conference"
+  title: "Accelerating Distributed Digital Ising Machines"
+  authors: "T. Wu, Z. Alswaidan, S. Mukherjee, T.-Y. Lee, D. Xu, A. Raut, H. Tye, A. K. Puthran, K. Selçuk, N. A. Aadit, K. Mai, P. Mohan, K. Y. Camsari, T. Srimani"
+  venue: "IEEE HPCA 2027"
+  url: "https://arxiv.org/abs/2611.23883"
+  year: 2027
+  note: "Accepted"
+  source: "arXiv"
+
+- group: "Forthcoming"
+  kind: "Journal"
+  title: "Probabilistic Computers for MIMO Detection: From Sparsification to 2D Parallel Tempering"
+  authors: "M. M. H. Sajeeb, C. Delacour, K. Callahan-Coray, S. Seshan, T. Srimani, K. Y. Camsari"
+  venue: "Communications Engineering"
+  url: "https://arxiv.org/abs/2601.09037"
+  note: "In press"
+  source: "arXiv"
+
+- group: "Forthcoming"
+  kind: "Journal"
+  title: "Probabilistic Approximate Optimization Using Single-Photon Avalanche Diode Arrays"
+  authors: "Z. Alswaidan, A. S. Abdelrahman, M. S. Sajal, S. Chowdhury, K.-C. Lin, H. Guthrie, S. Seshan, S. Blanton, F. Morone, M. P. Dandin, K. Y. Camsari, T. Srimani*"
+  venue: "npj Unconventional Computing"
+  url: "https://arxiv.org/abs/2602.13943"
+  note: "In press"
+  source: "arXiv"
+
+- group: "2026"
+  kind: "Journal"
+  title: "Gompertz Modeling of Dark Count Probability Transitions in Perimeter-Gated SPADs"
+  authors: "M. S. Sajal, Z. Alswaidan, T. Srimani, M. Dandin"
+  venue: "IEEE Photonics Technology Letters 38, 2037–2040"
+  url: "https://doi.org/10.1109/LPT.2026.3743294"
+  year: 2026
+  extra: "https://arxiv.org/abs/2606.12055"
+  label: "arXiv"
+
+- group: "2026"
+  kind: "Conference"
+  title: "Stochastic Sparse Attention for Memory-Bound Inference"
+  authors: "K. Lee, C. Delacour, K. Callahan-Coray, K. Jiang, C. Yaras, S. Oymak, T. Srimani, K. Y. Camsari"
+  venue: "ICML, Proceedings of Machine Learning Research 306, 63656–63682"
+  url: "https://proceedings.mlr.press/v306/lee26j.html"
+  year: 2026
+  source: "Proceedings"
+  extra: "https://arxiv.org/abs/2605.01910"
+  label: "arXiv"
+
+- group: "2026"
+  kind: "Conference"
+  title: "PowerWeave: Unlocking Energy-Efficient ML on GPUs with OS-Level Spatial Power Management"
+  authors: "V. Kypriotis, E. Dubberstein, P. H. Coppock, E. H. Solomon, R. Zamir, T. Srimani, D. Skarlatos"
+  venue: "ACM/IEEE ISCA, 2394–2408"
+  url: "https://doi.org/10.1109/ISCA66397.2026.00168"
+  year: 2026
+  extra: "https://www.cs.cmu.edu/~dskarlat/publications/powerweave_isca26.pdf"
+  label: "PDF"
+
+- group: "2026"
+  kind: "Conference"
+  title: "Contact Engineering of Foundry n-Type CNFETs with Al Contacts"
+  authors: "C. Smith, B. Kanevsky, A. Bayrashev, J. Warren, T. Srimani"
+  venue: "IEEE Device Research Conference (DRC), 1–2"
+  url: "https://doi.org/10.1109/DRC69467.2026.11779893"
+  year: 2026
+
+- group: "2026"
+  kind: "Conference"
+  title: "The Hacker Fab: An Open-Source Initiative for Nanofabrication Education"
+  authors: "B. J. Gonzalez, Y. I. Chen, J. Kunselman, J. K. Wirant, E. Bourcart, M. T. Moneck, T. Srimani, L. Pileggi"
+  venue: "IEEE ISCAS, 3758–3762"
+  url: "https://doi.org/10.1109/ISCAS66217.2026.11562797"
+  year: 2026
+
+- group: "2026"
+  kind: "Conference"
+  title: "Live Demonstration: The Hacker Fab Maskless Photolithography Stepper"
+  authors: "B. J. Gonzalez, Y. I. Chen, J. Kunselman, J. K. Wirant, E. Bourcart, M. T. Moneck, T. Srimani, L. Pileggi"
+  venue: "IEEE ISCAS, 1684"
+  url: "https://doi.org/10.1109/ISCAS66217.2026.11563033"
+  year: 2026
+
+- group: "2026"
+  kind: "Conference"
+  title: "3D IC Thermal Management with BEOL Wafer-Scale Sputtered Vertical h-BN"
+  authors: "C. Smith, B. Reese, A. Raut, Y.-T. Yang, J.-G. Zhu, T. Srimani"
+  venue: "ACM/IEEE DATE, 1–7"
+  url: "https://doi.org/10.23919/DATE69613.2026.11539458"
+  year: 2026
+
+- group: "2025"
+  kind: "Conference"
+  title: "Foundry Monolithic 3D Unlocks Large Throughput Benefits: 3D Memory with Tucked Sense Amplifiers + Logic using Heterogeneous Silicon CMOS + Resistive RAM + Carbon Nanotube FETs"
+  authors: "S. Choi, A. Raut, T. Wu, S. Dayo, A. Bechdolt, G. Dutta, S. Li, D. T. Rich, R. H. Yang, A. C. Yu, M. Nelson, M. M. Shulaker, R. M. Radway, S. Mitra, T. Srimani*"
+  venue: "IEEE International Electron Devices Meeting (IEDM), 1–4"
+  url: "https://doi.org/10.1109/IEDM50572.2025.11353729"
+  year: 2025
+  extra: "https://www.cmu.edu/ece/nexus/news/iedm_session_2025.html"
+  label: "CMU"
+
+- group: "2025"
+  kind: "Journal"
+  title: "Pushing the boundary of quantum advantage in hard combinatorial optimization with probabilistic computers"
+  authors: "S. Chowdhury, N. A. Aadit, A. Grimaldi, E. Raimondo, A. Raut, P. A. Lott, J. H. Mentink, M. M. Rams, F. Ricci-Tersenghi, M. Chiappini, L. S. Theogarajan, T. Srimani, G. Finocchio, M. Mohseni, K. Y. Camsari"
+  venue: "Nature Communications 16, 9193"
+  url: "https://doi.org/10.1038/s41467-025-64235-y"
+  year: 2025
+  extra: "https://arxiv.org/abs/2503.10302"
+  label: "arXiv"
+
+- group: "2025"
+  kind: "Journal"
+  title: "Scalable connectivity for Ising machines: Dense to sparse"
+  authors: "M. M. H. Sajeeb, N. A. Aadit, S. Chowdhury, T. Wu, C. Smith, D. Chinmay, A. Raut, K. Y. Camsari, C. Delacour, T. Srimani*"
+  venue: "Physical Review Applied 24, 014005"
+  url: "https://doi.org/10.1103/kx8m-5h3h"
+  year: 2025
+  extra: "https://arxiv.org/abs/2503.01177"
+  label: "arXiv"
+
+- group: "2025"
+  kind: "Journal"
+  title: "Probabilistic Bits Using Perimeter-Gated Single Photon Avalanche Diodes"
+  authors: "M. S. Sajal, T. Wu, M. P. Dandin, T. Srimani*"
+  venue: "IEEE Electron Device Letters 46, 1417–1420"
+  url: "https://doi.org/10.1109/LED.2025.3577944"
+  year: 2025
+  extra: "https://doi.org/10.36227/techrxiv.174114555.57877140/v1"
+  label: "TechRxiv"
+
+- group: "2025"
+  kind: "Journal"
+  title: "Overcoming Ambient Drift and Negative-Bias Temperature Instability in Foundry Carbon Nanotube Transistors"
+  authors: "A. C. Yu, T. Srimani*, M. M. Shulaker"
+  venue: "ACS Applied Materials & Interfaces 17, 20411–20417"
+  url: "https://doi.org/10.1021/acsami.4c22130"
+  year: 2025
+  extra: "https://arxiv.org/abs/2409.11297"
+  label: "arXiv"
+
+- group: "2025"
+  kind: "Journal"
+  title: "Omni 3D: BEOL-Compatible 3-D Logic With Omnipresent Power, Signal, and Clock"
+  authors: "S. Choi, C. Gilardi, P. Gutwin, R. M. Radway, T. Srimani, S. Mitra"
+  venue: "IEEE Transactions on Electron Devices 72, 2038–2045"
+  url: "https://doi.org/10.1109/TED.2025.3537955"
+  year: 2025
+  extra: "https://arxiv.org/abs/2409.16608"
+  label: "arXiv"
+
+- group: "2024"
+  kind: "Conference"
+  title: "Efficient Ultra-Dense 3D IC Power Delivery and Cooling Using 3D Thermal Scaffolding"
+  authors: "D. Rich, T. Srimani, M. Malakoutian, S. Chowdhury, S. Mitra"
+  venue: "IEEE/ACM ICCAD, 1–9"
+  url: "https://doi.org/10.1145/3676536.3676760"
+  year: 2024
+  extra: "https://doi.org/10.36227/techrxiv.174138638.81894365/v1"
+  label: "TechRxiv"
+
+- group: "2023"
+  kind: "Conference"
+  title: "Barrier Booster for Remote Extension Doping and its DTCO for 1D & 2D FETs"
+  authors: "C. Gilardi, G. Zeevi, S. Choi, S.-K. Su, T. Y. Hung, S. Li, N. Safron, Q. Lin, T. Srimani, M. Passlack, G. Pitner, E. Chen, I. P. Radu, H.-S. P. Wong, S. Mitra"
+  venue: "IEEE IEDM, 1–4"
+  url: "https://doi.org/10.1109/IEDM45741.2023.10413727"
+  year: 2023
+
+- group: "2023"
+  kind: "Conference"
+  title: "N3XT 3D Technology Foundations and Their Lab-to-Fab: Omni 3D Logic, Logic+Memory Ultra-Dense 3D, 3D Thermal Scaffolding"
+  authors: "T. Srimani, A. D. Bechdolt, S. Choi, C. Gilardi, A. Kasperovich, S. Li, Q. Lin, M. Malakoutian, P. McEwen, R. M. Radway, D. Rich, A. C. Yu, S. H. Fuller, S. Achour, S. Chowdhury, H.-S. P. Wong, M. M. Shulaker, S. Mitra"
+  venue: "IEEE IEDM, 1–4"
+  url: "https://doi.org/10.1109/IEDM45741.2023.10413794"
+  year: 2023
+  note: "Invited paper"
+
+- group: "2023"
+  kind: "Conference"
+  title: "Foundry Monolithic 3D BEOL Transistor + Memory Stack: Iso-performance and Iso-footprint BEOL Carbon Nanotube FET+RRAM vs. FEOL Silicon FET+RRAM"
+  authors: "T. Srimani†*, A. C. Yu†, R. M. Radway†, D. T. Rich, M. Nelson, S. Wong, D. Murphy, S. H. Fuller, G. Hills, S. Mitra, M. M. Shulaker"
+  venue: "IEEE Symposium on VLSI Technology and Circuits, 1–2"
+  url: "https://doi.org/10.23919/VLSITECHNOLOGYANDCIR57934.2023.10185414"
+  year: 2023
+  note: "Technology Best Student Paper Award"
+
+- group: "2023"
+  kind: "Conference"
+  title: "Ultra-Dense 3D Physical Design Unlocks New Architectural Design Points with Large Benefits"
+  authors: "T. Srimani†*, R. M. Radway†, J. Kim†, K. Prabhu, D. Rich, C. Gilardi, P. Raina, M. M. Shulaker, S. K. Lim, S. Mitra"
+  venue: "ACM/IEEE DATE, 1–6"
+  url: "https://doi.org/10.23919/DATE56975.2023.10137051"
+  year: 2023
+
+- group: "2022"
+  kind: "Journal"
+  title: "Comprehensive Study on High Purity Semiconducting Carbon Nanotube Extraction"
+  authors: "T. Srimani*, J. Ding, A. Yu, P. S. Kanhaiya, C. Lau, R. Ho, J. Humes, C. T. Kingston, P. R. L. Malenfant, M. M. Shulaker"
+  venue: "Advanced Electronic Materials 8, 2101377"
+  url: "https://doi.org/10.1002/aelm.202101377"
+  year: 2022
+
+- group: "2022"
+  kind: "Conference"
+  title: "Lift-off-Free Complementary Carbon Nanotube FETs Fabricated With Conventional Processing in a Silicon Foundry"
+  authors: "T. Srimani†*, A. C. Yu†, B. Benton, M. Nelson, M. M. Shulaker"
+  venue: "IEEE VLSI-TSA, 1–2"
+  url: "https://doi.org/10.1109/VLSI-TSA54299.2022.9771013"
+  year: 2022
+
+- group: "2022"
+  kind: "Journal"
+  title: "Foundry Integration of Carbon Nanotube FETs With 320 nm Contacted Gate Pitch Using New Lift-Off-Free Process"
+  authors: "A. C. Yu, T. Srimani, C. Lau, B. Benton, M. Nelson, M. M. Shulaker"
+  venue: "IEEE Electron Device Letters 43, 486–489"
+  url: "https://doi.org/10.1109/LED.2022.3144936"
+  year: 2022
+
+- group: "2020"
+  kind: "Conference"
+  title: "Heterogeneous Integration of BEOL Logic and Memory in a Commercial Foundry: Multi-Tier Complementary Carbon Nanotube Logic and Resistive RAM at a 130 nm node"
+  authors: "T. Srimani†, G. Hills†, M. D. Bishop, C. Lau, P. S. Kanhaiya, R. Ho, A. Amer, M. Chao, A. Yu, A. Wright, A. Ratkovich, D. Aguilar, A. Bramer, C. Cecman, A. Chov, G. Clark, G. Michaelson, M. Johnson, K. Kelley, P. Manos, K. Mi, U. Suriono, S. Vuntangboon, H. Xue, J. Humes, S. Soares, B. Jones, S. Burack, Arvind, A. P. Chandrakasan, B. Ferguson, M. Nelson, M. M. Shulaker"
+  venue: "IEEE Symposium on VLSI Technology, 1–2"
+  url: "https://doi.org/10.1109/VLSITECHNOLOGY18217.2020.9265083"
+  year: 2020
+  note: "Joint Technology and Circuits Focus Session"
+
+- group: "2020"
+  kind: "Conference"
+  title: "Manufacturing Methodology for Carbon Nanotube Electronics"
+  authors: "C. Lau, G. Hills, M. D. Bishop, T. Srimani, R. Ho, P. S. Kanhaiya, A. Yu, A. Amer, M. Chao, M. M. Shulaker"
+  venue: "IEEE VLSI-TSA, 134–135"
+  url: "https://doi.org/10.1109/VLSI-TSA48913.2020.9203734"
+  year: 2020
+
+- group: "2020"
+  kind: "Conference"
+  title: "Advances in Carbon Nanotube Technologies: From Transistors to a RISC-V Microprocessor"
+  authors: "G. Hills, C. Lau, T. Srimani, M. D. Bishop, P. S. Kanhaiya, R. Ho, A. Amer, M. M. Shulaker"
+  venue: "ACM ISPD, 33–38"
+  url: "https://doi.org/10.1145/3372780.3378170"
+  year: 2020
+
+- group: "2020"
+  kind: "Journal"
+  title: "Fabrication of carbon nanotube field-effect transistors in commercial silicon manufacturing facilities"
+  authors: "M. D. Bishop, G. Hills, T. Srimani, C. Lau, D. Murphy, S. H. Fuller, J. Humes, A. S. Ratkovich, M. Nelson, M. M. Shulaker"
+  venue: "Nature Electronics 3, 492–501"
+  url: "https://doi.org/10.1038/s41928-020-0419-7"
+  year: 2020
+
+- group: "2019"
+  kind: "Journal"
+  title: "Modern microprocessor built from complementary carbon nanotube transistors"
+  authors: "G. Hills, C. Lau, A. Wright, S. H. Fuller, M. D. Bishop, T. Srimani, P. S. Kanhaiya, R. Ho, A. Amer, Y. Stein, D. Murphy, Arvind, A. P. Chandrakasan, M. M. Shulaker"
+  venue: "Nature 572, 595–602"
+  url: "https://doi.org/10.1038/s41586-019-1493-8"
+  year: 2019
+  extra: "https://news.mit.edu/2019/carbon-nanotubes-microprocessor-0828"
+  label: "MIT News"
+
+- group: "2019"
+  kind: "Conference"
+  title: "Monolithic Three-Dimensional Imaging System: Carbon Nanotube Computing Circuitry Integrated Directly Over Silicon Imager"
+  authors: "T. Srimani*, G. Hills, C. Lau, M. M. Shulaker"
+  venue: "IEEE Symposium on VLSI Technology, T24–T25"
+  url: "https://doi.org/10.23919/VLSIT.2019.8776514"
+  year: 2019
+  note: "Technology Highlight and live demonstration"
+
+- group: "2019"
+  kind: "Journal"
+  title: "Asymmetric gating for reducing leakage current in carbon nanotube field-effect transistors"
+  authors: "T. Srimani, G. Hills, X. Zhao, D. A. Antoniadis, J. A. del Alamo, M. M. Shulaker"
+  venue: "Applied Physics Letters 115, 063107"
+  url: "https://doi.org/10.1063/1.5098322"
+  year: 2019
+
+- group: "2018"
+  kind: "Journal"
+  title: "30-nm Contacted Gate Pitch Back-Gate Carbon Nanotube FETs for Sub-3-nm Nodes"
+  authors: "T. Srimani, G. Hills, M. D. Bishop, M. M. Shulaker"
+  venue: "IEEE Transactions on Nanotechnology 18, 132–138"
+  url: "https://doi.org/10.1109/TNANO.2018.2888640"
+  year: 2018
+
+- group: "2018"
+  kind: "Journal"
+  title: "Tunable n-Type Doping of Carbon Nanotubes through Engineered Atomic Layer Deposition HfOX Films"
+  authors: "C. Lau, T. Srimani, M. D. Bishop, G. Hills, M. M. Shulaker"
+  venue: "ACS Nano 12, 10924–10931"
+  url: "https://doi.org/10.1021/acsnano.8b04208"
+  year: 2018
+
+- group: "2017"
+  kind: "Journal"
+  title: "Negative Capacitance Carbon Nanotube FETs"
+  authors: "T. Srimani, G. Hills, M. D. Bishop, U. Radhakrishna, A. Zubair, R. S. Park, Y. Stein, T. Palacios, D. A. Antoniadis, M. M. Shulaker"
+  venue: "IEEE Electron Device Letters 39, 304–307"
+  url: "https://doi.org/10.1109/LED.2017.2781901"
+  year: 2017
+
+- group: "2016"
+  kind: "Conference"
+  title: "Robust and high sensitivity biosensor using injection locked spin torque nano-oscillators"
+  authors: "T. Srimani, B. Manna, A. K. Mukhopadhyay, K. Roy, M. Sharad"
+  venue: "IEEE DRC, 1–2"
+  url: "https://doi.org/10.1109/DRC.2016.7548461"
+  year: 2016
+  extra: "https://arxiv.org/abs/1511.09072"
+  label: "arXiv"
+
+- group: "Preprints"
+  kind: "Preprint"
+  title: "A 28nm 27,648-Spin Multichip Digital Ising Accelerator with Pegasus Connectivity"
+  authors: "T. Wu, A. Raut, I. Khor, Z. Alswaidan, T.-Y. Lee, H. Kuang, N. A. Aadit, A. Raju, D. Chinmay, S. Das, K. Mai, K. Çamsarı, T. Srimani"
+  venue: "arXiv 2609.07907"
+  url: "https://arxiv.org/abs/2609.07907"
+  year: 2026
+  source: "arXiv"
+
+- group: "Preprints"
+  kind: "Preprint"
+  title: "Programmable Probabilistic Computer with 1,000,000 p-bits"
+  authors: "N. A. Aadit, X. Zhang, S. Chowdhury, K. Callahan-Coray, K. Lee, S. Bunaiyan, S. Seshan, C. Thomas, J. Twigg, A. Seawright, F. Brewer, T. Srimani, K. Y. Çamsarı"
+  venue: "arXiv 2606.25313"
+  url: "https://arxiv.org/abs/2606.25313"
+  year: 2026
+  source: "arXiv"
+
+- group: "Workshop"
+  kind: "Workshop"
+  title: "Next-generation Probabilistic Computing Hardware with 3D MOSAICs, Illusion Scale-up, and Co-design"
+  authors: "T. Srimani, R. M. Radway, M. Mohseni, K. Y. Çamsarı, S. Mitra"
+  venue: "DOE ASCR Workshop on Basic Research Needs for Analog Computing for Science"
+  url: "https://arxiv.org/abs/2409.11422"
+  year: 2024
+  note: "Position paper"
+  source: "arXiv"
+
+- group: "Patents"
+  kind: "Patent"
+  title: "Probabilistic bits and circuits using perimeter-gated single photon avalanche diodes"
+  authors: "T. Srimani, M. S. R. Sajal, T. Wu, M. P. Dandin"
+  venue: "International patent application WO 2026/188066 A2"
+  year: 2026
+  note: "Published application"
+  url: "https://patents.google.com/patent/WO2026188066A2/en"
+  source: "Google Patents"
+
+- group: "Patents"
+  kind: "Patent"
+  title: "Back-gate field-effect transistors and methods for making the same"
+  authors: "M. Shulaker, T. Srimani, S. Fuller, Y. Stein, D. Murphy"
+  venue: "U.S. Patent 11,626,486 B2"
+  year: 2023
+  note: "Granted"
+  url: "https://patents.google.com/patent/US11626486B2/en"
+  source: "Google Patents"
+
+- group: "Theses"
+  kind: "Thesis"
+  title: "Nanosystems: From the Lab to the Fab"
+  authors: "T. Srimani"
+  venue: "Ph.D. thesis, MIT Electrical Engineering and Computer Science"
+  year: 2022
+  url: "https://dspace.mit.edu/handle/1721.1/146295"
+  source: "MIT DSpace"
+
+- group: "Theses"
+  kind: "Thesis"
+  title: "Energy efficient computing: from nanotubes to negative capacitance"
+  authors: "T. Srimani"
+  venue: "S.M. thesis, MIT Electrical Engineering and Computer Science"
+  year: 2018
+  url: "https://dspace.mit.edu/handle/1721.1/118042"
+  source: "MIT DSpace"
