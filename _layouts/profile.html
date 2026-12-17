@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {% capture title %}{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}{% endcapture %}
+  {% assign description = page.description | default: site.description %}
+  <title>{{ title | escape }}</title>
+  <meta name="description" content="{{ description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ site.og_image | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="/images/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-serif-4.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/profile.css">
+  {% if page.url == '/publications/' %}<script defer src="/assets/js/papers.js"></script>{% endif %}
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>
+        <img src="/images/mark.svg" width="31" height="31" alt="">{{ site.author.name }}
+      </a>
+      <nav aria-label="Main">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <a class="out lab-link" href="https://www.cmu.edu/ece/nexus/">NEXUS</a>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/">{{ site.author.name }}</a><br>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
+      <div class="links">
+        <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <a href="https://x.com/{{ site.author.twitter }}">X</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
